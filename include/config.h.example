@@ -1,0 +1,44 @@
+/**
+ * config.h.example —— 配置模板，复制到同目录并重命名为 config.h 后填写
+ *
+ * config.h 已被 .gitignore 忽略，不会上传到 Git 仓库。
+ * 下面只需填入你自己的 WiFi 与 OneNET 参数，引脚和阈值按实际接线调整。
+ */
+
+#ifndef CONFIG_H
+#define CONFIG_H
+
+// ================= WiFi 配置 =================
+#define WIFI_SSID     "YOUR_WIFI_SSID"
+#define WIFI_PASS     "YOUR_WIFI_PASSWORD"
+
+// ================= OneNET 配置 =================
+#define ONENET_PRODUCT_ID   "YOUR_PRODUCT_ID"
+#define ONENET_DEVICE_NAME  "YOUR_DEVICE_NAME"
+#define ONENET_API_KEY      "YOUR_API_KEY"
+
+// OneNET MQTT 服务器固定参数（非加密端口 1883）
+#define ONENET_SERVER       "studio-mqtt.heclouds.com"
+#define ONENET_PORT         1883
+
+// ================= 硬件引脚配置 =================
+#define DHT_PIN 19
+#define MQ2_PIN 33
+#define IR_PIN 34
+#define PIR_PIN 13
+
+#define LIGHT_CONTROL_PIN 21
+#define LIGHT_ON_LEVEL HIGH
+
+#define RELAY_PIN 25
+
+// ================= 报警阈值与关闭回差 =================
+#define SMOKE_THRESHOLD 40
+#define TEMP_THRESHOLD 35
+#define HUMIDITY_THRESHOLD 70
+
+#define SMOKE_HYSTERESIS 5
+#define TEMP_HYSTERESIS 2.0f
+#define HUMIDITY_HYSTERESIS 5.0f
+
+#endif
